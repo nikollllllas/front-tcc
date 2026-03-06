@@ -13,6 +13,7 @@ type Student = {
   createdAt: string;
   updatedAt: string;
 };
+
 type StudentTableRowProps = {
   student: Student;
 };
